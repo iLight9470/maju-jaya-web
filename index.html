@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MAJU JAYA GROUP</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    h1, h2, h3, .heading-font { font-family: 'Bebas Neue', cursive; letter-spacing: .05em }
+    body { font-family: 'Inter', sans-serif }
+  </style>
+</head>
+
+<body class="bg-white text-slate-900">
+
+<!-- HERO -->
+<section class="relative min-h-[90vh] flex items-center bg-slate-900 overflow-hidden">
+  <div class="absolute inset-0">
+    <img id="hero-image" class="w-full h-full object-cover opacity-40 grayscale">
+  </div>
+
+  <div class="relative z-10 container mx-auto px-6">
+    <h1 id="hero-title" class="text-7xl lg:text-9xl text-white mb-8"></h1>
+    <p id="hero-desc" class="text-slate-300 text-lg max-w-xl mb-10"></p>
+
+    <div class="flex gap-10">
+      <div>
+        <span id="steel" class="text-4xl text-white font-black heading-font"></span>
+        <div class="text-xs text-orange-500 font-bold uppercase">Ton Besi Terkirim</div>
+      </div>
+      <div>
+        <span id="partner" class="text-4xl text-white font-black heading-font"></span>
+        <div class="text-xs text-orange-500 font-bold uppercase">Mitra Kontraktor</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KATALOG -->
+<section id="kategori" class="py-24 container mx-auto px-6">
+  <h2 class="text-6xl font-black uppercase mb-16">Katalog Material</h2>
+  <div id="katalog" class="grid md:grid-cols-3 gap-6"></div>
+</section>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init()</script>
+<script src="script.js"></script>
+</body>
+</html>

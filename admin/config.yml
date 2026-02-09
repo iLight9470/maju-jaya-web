@@ -1,0 +1,40 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "hero"
+    label: "Hero"
+    files:
+      - file: "content/hero.md"
+        label: "Hero Content"
+        fields:
+          - { label: "Judul", name: "title", widget: "string" }
+          - { label: "Deskripsi", name: "desc", widget: "text" }
+          - { label: "Gambar", name: "image", widget: "image" }
+
+  - name: "stats"
+    label: "Statistik"
+    files:
+      - file: "content/stats.md"
+        label: "Stats"
+        fields:
+          - { label: "Ton Besi", name: "steel", widget: "string" }
+          - { label: "Mitra", name: "partner", widget: "string" }
+
+  - name: "katalog"
+    label: "Katalog"
+    files:
+      - file: "content/katalog.json"
+        label: "Items"
+        fields:
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Judul", name: "title", widget: "string" }
+              - { label: "List", name: "points", widget: "list" }
+              - { label: "Gambar", name: "image", widget: "image" }
